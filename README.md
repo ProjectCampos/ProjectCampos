@@ -15,7 +15,7 @@
 <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23a27bd8" width="16" /> &nbsp;**Programadora de Sistemas de Informação** na **Atlas Inovações**, com foco em **automações no Zendesk**<br>
 <img src="https://api.iconify.design/lucide/bot.svg?color=%23a27bd8" width="16" /> &nbsp;Desenvolvimento de automações e fluxos com IA para otimizar o atendimento ao cliente<br>
 <img src="https://api.iconify.design/lucide/headset.svg?color=%23a27bd8" width="16" /> &nbsp;Antes, **Analista de Suporte**: atendimento e gestão de tickets no **Zendesk**, com **SQL**, **MongoDB** e **Postman**<br>
-<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a27bd8" width="16" /> &nbsp;Graduada em **Computação para Internet** · Técnica em **Informática para Internet** (Etec)<br>
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a27bd8" width="16" /> &nbsp;Cursando **Análise e Desenvolvimento de Sistemas** (USCS) · Técnica em **Informática para Internet** integrado ao Ensino Médio (Etec)<br>
 <img src="https://api.iconify.design/lucide/map-pin.svg?color=%23a27bd8" width="16" /> &nbsp;Ribeirão Pires – SP, Brasil
 
 <details>
@@ -25,7 +25,7 @@
 <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23a27bd8" width="16" /> &nbsp;**Information Systems Programmer** at **Atlas Inovações**, focused on **Zendesk automations**<br>
 <img src="https://api.iconify.design/lucide/bot.svg?color=%23a27bd8" width="16" /> &nbsp;Building AI-powered automations and workflows to optimize customer support<br>
 <img src="https://api.iconify.design/lucide/headset.svg?color=%23a27bd8" width="16" /> &nbsp;Previously **Support Analyst**: customer support and ticket management in **Zendesk**, using **SQL**, **MongoDB** and **Postman**<br>
-<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a27bd8" width="16" /> &nbsp;Degree in **Internet Computing** · IT for Internet technician (Etec)<br>
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23a27bd8" width="16" /> &nbsp;Studying **Systems Analysis and Development** (USCS) · IT for Internet technician, integrated with high school (Etec)<br>
 <img src="https://api.iconify.design/lucide/map-pin.svg?color=%23a27bd8" width="16" /> &nbsp;Ribeirão Pires – SP, Brazil
 
 </details>
