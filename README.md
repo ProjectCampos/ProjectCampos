@@ -55,8 +55,8 @@
 ## <img src="https://api.iconify.design/lucide/chart-no-axes-column.svg?color=%23a27bd8" width="22" /> Estatísticas
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProjectCampos&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=A27BD8&text_color=c9d1d9" alt="Linguagens mais usadas" />
-  <img height="170" src="https://streak-stats.demolab.com?user=ProjectCampos&hide_border=true&background=0d1117&ring=A27BD8&fire=A27BD8&currStreakLabel=A27BD8&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="Sequência de contribuições" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=ProjectCampos&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=A27BD8&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas" />
+  <img height="170" src="https://streak-stats.demolab.com?user=ProjectCampos&hide_border=true&background=0d1117&ring=A27BD8&fire=A27BD8&currStreakLabel=A27BD8&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&locale=pt_BR" alt="Sequência de contribuições" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:634781,100:3B2A55&height=90&section=footer" width="100%" />
